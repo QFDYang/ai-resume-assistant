@@ -1,0 +1,88 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: ai-resume-coach
+  threads:
+    virtual:
+      enabled: true
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ai_resume_coach
+    username: postgres
+    password: "${DB_PASSWORD:postgres123}"
+    driver-class-name: org.postgresql.Driver
+  sql:
+    init:
+      mode: always
+  data:
+    redis:
+      host: localhost
+      port: 6379
+  servlet:
+    multipart:
+      max-file-size: 20MB
+      max-request-size: 25MB
+  mail:
+    host: "${MAIL_HOST:smtp.qq.com}"
+    port: "${MAIL_PORT:587}"
+    username: "${MAIL_USERNAME:noreply@airesume.com}"
+    password: "${MAIL_PASSWORD:change-me}"
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+  ai:
+    openai:
+      base-url: "${OPENAI_BASE_URL:https://api.openai.com/v1}"
+      api-key: "${OPENAI_API_KEY:sk-xxx}"
+      chat:
+        options:
+          model: gpt-4o-mini
+      embedding:
+        options:
+          model: text-embedding-3-small
+    vectorstore:
+      pgvector:
+        index-type: hnsw
+        distance-type: cosine_distance
+        dimensions: 1536
+        initialize-schema: true
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+  global-config:
+    db-config:
+      id-type: auto
+
+app:
+  jwt:
+    secret: "${JWT_SECRET:change-me-32-bytes-change-me-32-bytes}"
+    expire-minutes: 120
+  upload-dir: ./uploads
+  aes-key: "${AES_KEY:change-me-32-bytes-change-me-32!}"
+  tessdata-path: "${TESSDATA_PATH:}"
+  mail:
+    enabled: "${MAIL_ENABLED:false}"
+  model:
+    cheap: gpt-4o-mini
+    strong: gpt-4o
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+  endpoint:
+    health:
+      show-details: always
+  health:
+    mail:
+      enabled: false
+
+logging:
+  level:
+    com.airesume: debug

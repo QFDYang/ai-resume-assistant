@@ -1,0 +1,8 @@
+[
+  {"id":"java-backend","resume":"Built REST endpoints with Spring Boot and cached job listings with Redis.","jd":"Required: Spring Boot and Redis. Nice to have: Kafka.","evidence":{"Spring Boot":"Built REST endpoints with Spring Boot","Redis":"cached job listings with Redis","Kafka":""}},
+  {"id":"java-vs-js","resume":"Implemented dashboards in JavaScript and Vue.","jd":"Required: Java and Vue.","evidence":{"Java":"","Vue":"dashboards in JavaScript and Vue"}},
+  {"id":"negated-skill","resume":"Packaged an app with Docker. No hands-on Kubernetes experience.","jd":"Required: Docker and Kubernetes.","evidence":{"Docker":"Packaged an app with Docker","Kubernetes":""}},
+  {"id":"db-alias","resume":"Optimized a Postgres reporting query using an index.","jd":"Required: PostgreSQL and Redis.","evidence":{"PostgreSQL":"Optimized a Postgres reporting query","Redis":""}},
+  {"id":"out-of-dictionary","resume":"Built and deployed API endpoints with FastAPI.","jd":"Required: FastAPI and Python.","evidence":{"FastAPI":"Built and deployed API endpoints with FastAPI","Python":""}},
+  {"id":"stack-mismatch","resume":"Implemented accessible UI components with React and TypeScript.","jd":"Required: React, TypeScript and MySQL.","evidence":{"React":"UI components with React and TypeScript","TypeScript":"UI components with React and TypeScript","MySQL":""}}
+]

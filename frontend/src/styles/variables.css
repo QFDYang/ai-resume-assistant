@@ -1,0 +1,90 @@
+:root {
+  --color-primary: #2d7055;
+  --el-color-primary: #2d7055;
+  --color-primary-light: #eaf3eb;
+  --color-success: #4d825e;
+  --color-success-light: #edf5ea;
+  --color-warning: #bd8534;
+  --color-warning-light: #fbf3e5;
+  --color-danger: #b95e48;
+  --color-danger-light: #fbefea;
+  --color-info: #909399;
+
+  --color-text-primary: #263b31;
+  --color-text-regular: #58685f;
+  --color-text-secondary: #829087;
+  --color-text-placeholder: #aab3ac;
+
+  --color-bg-page: #f4f6f0;
+  --color-bg-card: #fffefa;
+  --color-bg-hover: #edf3eb;
+
+  --color-border: #e5eae2;
+  --color-border-light: #d9e2d9;
+
+  --color-sidebar-bg: #1f4538;
+  --color-sidebar-text: #bfd0c5;
+  --color-sidebar-active-bg: #2c5a48;
+  --color-sidebar-active-text: #f0d18b;
+
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 20px;
+  --spacing-xl: 24px;
+  --spacing-2xl: 40px;
+
+  --font-size-xs: 12px;
+  --font-size-sm: 14px;
+  --font-size-md: 15px;
+  --font-size-lg: 18px;
+  --font-size-xl: 28px;
+
+  --radius-sm: 6px;
+  --radius-md: 11px;
+  --radius-lg: 16px;
+  --radius-circle: 50%;
+
+  --shadow-card: 0 6px 22px 0 rgba(35, 74, 51, 0.055);
+  --shadow-hover: 0 10px 28px 0 rgba(35, 74, 51, 0.11);
+
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease;
+
+  --sidebar-width: 220px;
+  --sidebar-collapsed-width: 64px;
+  --header-height: 60px;
+}
+
+:root.dark {
+  --color-primary: #76ad87;
+  --el-color-primary: #76ad87;
+  --color-primary-light: #1d362a;
+  --color-success: #83b88d;
+  --color-success-light: #1a3325;
+  --color-warning: #d7a455;
+  --color-warning-light: #3d2e1b;
+  --color-danger: #d48470;
+  --color-danger-light: #3d241f;
+  --color-info: #909399;
+
+  --color-text-primary: #e5eaf3;
+  --color-text-regular: #cfd3dc;
+  --color-text-secondary: #a3a6ad;
+  --color-text-placeholder: #8d9095;
+
+  --color-bg-page: #172019;
+  --color-bg-card: #202b23;
+  --color-bg-hover: #2a382e;
+
+  --color-border: #414243;
+  --color-border-light: #414243;
+
+  --color-sidebar-bg: #15251d;
+  --color-sidebar-text: #c3d1c7;
+  --color-sidebar-active-bg: #294638;
+  --color-sidebar-active-text: #e8c982;
+
+  --shadow-card: 0 2px 12px 0 rgba(0, 0, 0, 0.3);
+  --shadow-hover: 0 4px 16px 0 rgba(0, 0, 0, 0.4);
+}

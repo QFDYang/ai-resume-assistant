@@ -1,0 +1,22 @@
+# Build & dependencies
+node_modules/
+dist/
+backend/target/
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
+
+# IDE & tooling
+.idea/
+.vscode/
+*.iml
+.arts/
+.codeartsdoer/
+.merkle-snapshot.json
+
+# Runtime & secrets
+logs/
+uploads/
+.env
+.env.*
+*.log
